@@ -1,4 +1,3 @@
-import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
 // Todo lo que esté dentro de /protected exige haber iniciado sesión
@@ -14,7 +13,6 @@ export default function ProtectedLayout({
       <div className="flex-1 w-full max-w-5xl flex flex-col gap-10 p-5">
         {children}
       </div>
-      <SiteFooter />
     </main>
   );
 }
